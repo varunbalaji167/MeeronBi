@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",
-    "@sentry/nextjs": "^11.4.0",
+    "@sentry/nextjs": "^11.28.0",
     "bcryptjs": "^2.4.3",
     "dotenv": "^17.4.2",
     "jose": "^4.15.9",
@@ -35,7 +35,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "recharts": "^2.12.7",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "zod": "^3.23.8"
   },
   "devDependencies": {
